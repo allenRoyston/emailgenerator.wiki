@@ -28,8 +28,32 @@ npm run dev
 npm run build
 gulp
 ```
-While the site is in **Dev Mode** the server is not running (it will be using Webpack).  **Use this to the develop the site only.**  It will not use save/load actual data but will instead utilize unchangeable dummy data.  Dev Mode will also display a huge orange banner at the top of the page to eliminate any confusion.  
+While the site is in **Dev Mode** the server is not running (it will be using Webpack).  **Use this to the develop the site only.**  It will not use save/load actual data but will instead utilize unchangeable dummy data.  **Dev Mode** will also display a huge orange banner at the top of the page to eliminate any confusion.  
 
-**App Mode** is the site running using live data.  Changes made in Dev Mode must be compiled first. Gulp will start the server (and begin watching for changes in instructions/build.json).
+**App Mode** is the site running using live data.  Changes made in **Dev Mode** must be compiled first. Gulp will start the server (and begin watching for changes in instructions/build.json).
 
 
+# NPM Commands
+```javascript
+// start dev mode (see above)
+npm run dev
+
+// force a webpack build of the most up to date code (generally ran if you've made changes in dev mode)
+npm run build
+
+// start the server (primarilly used to test APIs)
+npm run server
+```
+
+# GULP Commands
+Generally speaking you shouldn't have to run these at all, sans the main _gulp _command.  However, in a few instances it might be worth running for diagnostic reasons.
+```javascript
+// starts server, watches for changes in instructions/build.json
+gulp 
+
+// will rebuild the email template (outputs to output/template.html)
+gulp build
+
+// removes output/template.html 
+gulp clean
+```
