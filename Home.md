@@ -2,7 +2,7 @@
 These notes are really for me because I'm totally not going to remember how this fucking thing works a month from now.  Essentially it works as follows:
 
 ### When the site is running, a cascade of effects will be triggered when changes are made.  This is their order:
-* When the site is running, changes to the data model are being watched and will trigger createOutput().
+* On the site, changes to the data model are being watched and will trigger createOutput().
 * createOutput() will POST the data model and will rewrite _instructions/build.json_.  
 * Gulp is watching for changes in this file, and will rebuild _output/template.html_.
 * After that happens, it will trigger fetchPreview().  
