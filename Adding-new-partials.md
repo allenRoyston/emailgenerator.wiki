@@ -22,3 +22,4 @@ html/partials/<foldername>
 - html/partials/newPartial/defaults.json
 ```
 
+Click here to see an [example on how these two files should look](https://github.com/allenRoyston/emailgenerator/wiki/New-Partial-Example).
