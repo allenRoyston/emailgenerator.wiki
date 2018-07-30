@@ -1,4 +1,4 @@
-# example.html
+# html/partials/example/example.html
 ```
 <!-- EXAMPLE TEMPLATE -->
 <tr>
@@ -9,7 +9,7 @@
 
 ```
 
-# default.json
+# html/partials/example/default.json
 ```
 {
   "name": "Example",
