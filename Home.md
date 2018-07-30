@@ -19,9 +19,12 @@ When the site is running, it will fetch data contained from _instructions/build.
 
 
 
-# Backend
-There is a NodeJS/Express server that handles serving the site and handling the upload.  It works in tangent with Gulp to watch for changes to rebuild 
+# Dev Mode vs App Mode
+```javascript
+npm run dev
 
+gulp
+```
 
 
 
