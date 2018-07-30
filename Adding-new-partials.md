@@ -22,7 +22,3 @@ html/partials/<foldername>
 - html/partials/newPartial/defaults.json
 ```
 
-
-
-***
-
