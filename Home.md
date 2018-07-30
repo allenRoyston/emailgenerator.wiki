@@ -1,5 +1,5 @@
 # How it works:
-These notes are really for me because I'm totally not going to remember how this fucking thing works a month from now.  Essentially it works using the following systems:
+These notes are really for me because I'm totally not going to remember how this fucking thing works a month from now.  There are **three systems at work** (Gulp, Express and the website itself), and they all handle a critical task.  
 
 ### Gulp
 Gulp is responsible for rebuilding the completed email template.  It uses the information in _instructions/build.json_ to physically build out the final email template contained in _output/template.html_.  It constructs the file according to the data found in _instructions/build.json_ and the template partials contained in html/*.
