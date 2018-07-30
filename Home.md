@@ -2,10 +2,12 @@
 These notes are really for me because I'm totally not going to remember how this fucking thing works a month from now.  Essentially it works as follows:
 
 1. When the site is running, a Gulp file begins watching for changes in _instructions/build.json_.  
-1. This file gets changed when the user makes changes to partial properties on the site.  
-1. In _src/components/elements/EmailGenerator/emailGenerator.ts_, there is a watch that will send a POST with updated values.  
-1. When the _build.json_ is changed, it triggers a rebuild of the _output/template.html_
-1.  
+1. Changes to this file are made in the following order:
+* When the site is running, changes to the data model are being watched and will trigger createOutput().
+* createOutput() will POST the data model and will rewrite _instructions/build.json_.  
+* Gulp is watching for changes in this file, and will rebuild _output/template.html_.
+* After that happens, it will trigger fetchPreview().  
+* fetchPreview() will trigger the refreshIframe() in the _html/iframe.html_, updating the iFrame with the contents of _rebuild/template.html_
 
 
 # Backend
