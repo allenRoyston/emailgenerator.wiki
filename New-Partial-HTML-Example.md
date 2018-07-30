@@ -1,5 +1,4 @@
 `
-<!-- Main Content -->
 <tr>
   <td width="[m_width]" height="auto" bgcolor='[bgcolor]'>
       <table width="[m_width]" style="min-width: [m_width]px; width: [m_width]px; table-layout:fixed; padding: [padding]" border="0" cellspacing="0" cellpadding="0">
@@ -37,7 +36,4 @@
       </table>
   </td>
 </tr>
-<!-- / Main Content -->
-
-
 `
