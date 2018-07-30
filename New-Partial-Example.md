@@ -33,7 +33,8 @@
 }
 ```
 
-
+# Add a global variable
+Using a global is super easy.  (Click here)[https://github.com/allenRoyston/emailgenerator/wiki/Globals] to see an example.
 
 # JSON Content 
 **title**:  Can be named anything and will appear on the site as the field name.
