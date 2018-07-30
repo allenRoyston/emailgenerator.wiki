@@ -2,6 +2,7 @@
 
 Global variables (located in _html/globals.json_) generally don't need to be altered unless you plan on adding additional properties.  If you do, however, their addition will be noticed on site refresh.  
 
+The file currently looks like this:
 ``` javascript
 {
   "content": [
@@ -73,4 +74,15 @@ Global variables (located in _html/globals.json_) generally don't need to be alt
     }                          
   ]
 }
+```
+
+# Using a Global 
+In a template, you can easily apply a global by adding the key value into the partial.  For example, if you want to use a globals simply add it into your html partial as such:
+
+``` html
+<tr>
+  <td bgcolor="[g_color5]" >
+    <h1 style='color: [g_black]' >[subjectline]</h1>
+  </td>
+</tr>
 ```
