@@ -21,10 +21,15 @@ When the site is running, it will fetch data contained from _instructions/build.
 
 # Dev Mode vs App Mode
 ```javascript
+// development mode
 npm run dev
 
+// app mode
+npm run build
 gulp
 ```
+While the site is in **Dev Mode** the server is not running (it will be using Webpack).  **Use this to the develop the site only.**  It will not use save/load actual data but will instead utilize unchangeable dummy data.  Dev Mode will also display a huge orange banner at the top of the page to eliminate any confusion.  
 
+App Mode is the site running using live data.  Changes made in Dev Mode must be compiled first. Gulp will start the server (and begin watching for changes in instructions/build.json).
 
 
