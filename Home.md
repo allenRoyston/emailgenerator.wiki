@@ -1,4 +1,14 @@
-# How it works:
+# Quickstart
+This is all you need to do to get started immediately.  If this doesn't work something is broken.
+```javascript
+git clone https://github.com/allenRoyston/emailgenerator
+cd emailgenerator
+npm install
+npm run build
+gulp
+```
+
+# How it works
 These notes are really for me because I'm totally not going to remember how this fucking thing works a month from now.  There are **three systems at work** (Gulp, Express and the website itself), and they all handle a critical task.  
 
 ### Gulp
