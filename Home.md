@@ -6,4 +6,4 @@ The Email Generator is meant to be a useful tool but is also somewhat complex as
 
 Or 
 
-###  Expanding it's utility
+###  [Expanding it's utility](https://github.com/allenRoyston/emailgenerator/wiki/6./)-Expanding-Site-Functionality)
