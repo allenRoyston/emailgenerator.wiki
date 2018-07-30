@@ -4,12 +4,15 @@ Creating new partials are a snap.  Once they're created, they'll begin to show u
 
 
 1.)  In the root folder, navigate to the following:
+<br>
 `html/partials/`
 
 2.)  In here, create a new folder.  You can name them anything.
+<br>
 `html/partials/<foldername>`
 
 3.)  From here, you'll need to create two files:  1.)  A .html template and a json file.  The html file **MUST HAVE** the same name as the folder.  The json file **MUST HAVE** the name default.  For example:
+<br>
 `- html/partials/**newPartial**/**newPartial**.html`
 `- html/partials/**newPartial**/defaults.json`
 
