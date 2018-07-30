@@ -43,11 +43,10 @@
 **value**:  Their starting default value.  If you want to default to a global variable (for example, **g_color1**), then simply place them in brackets.  (i.e. **[g_color2]**).  For a complete list of global variables see below.
 <br><br>
 **type**:  There are several types.  Use one which is best applicable to your property.  
-* textarea, 
-* input
-* inputpx
-* inputcolor
-* inputpx
-* inputfontweight
-* inputfont 
-* dropdownalignment
+* textarea  [for HTML]
+* input [for any type of input]
+* inputpx [for strict number input]
+* inputcolor [for color input]
+* inputfontweight [for 'bold', 'normal', 'light']
+* inputfont [for input various webfonts selector]
+* dropdownalignment [for 'left', 'right', 'center', 'justified']
