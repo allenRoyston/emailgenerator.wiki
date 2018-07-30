@@ -18,8 +18,8 @@ html/partials/<foldername>
 3.)  From here, you'll need to create two files:  1.)  A .html template and a json file.  The html file **MUST HAVE** the same name as the folder.  The json file **MUST HAVE** the name default.  For example:
 <br>
 ```javascript
-- html/partials/[newPartial]/[newPartial].html
-- html/partials/[newPartial]/defaults.json
+- html/partials/newPartial/newPartial.html
+- html/partials/newPartial/defaults.json
 ```
 
 
