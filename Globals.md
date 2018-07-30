@@ -76,7 +76,7 @@ The file currently looks like this:
 }
 ```
 
-# Using a Global 
+# Using a Global in a partial
 In a template, you can easily apply a global by adding the key value into the partial.  For example, if you want to use a globals simply add it into your html partial as such:
 
 ``` html
@@ -85,4 +85,29 @@ In a template, you can easily apply a global by adding the key value into the pa
     <h1 style='color: [g_black]' >[subjectline]</h1>
   </td>
 </tr>
+```
+
+# Setting a Global as a default value
+```javascript
+{
+  "name": "Example",
+  "metadata": {
+    "type": "prebuilt"
+  },
+  "content": [
+    {
+      "title": "text color",
+      "key": "textcolor",
+      "value": "[g_white]",
+      "type": "inputcolor"
+    },
+    {
+      "title": "background color",
+      "key": "bg_color",
+      "value": "[g_color1]",
+      "type": "inputcolor"
+    }
+  ]
+}
+
 ```
