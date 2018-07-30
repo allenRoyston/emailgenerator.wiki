@@ -41,6 +41,7 @@
 **key**:  Can be named anything but must match the HTML value for a proper swap.  There are certain keywords that should be used whenever possible.  See list below for a complete breakdown of shared properties.  
 
 **value**:  Their starting default value.  If you want to default to a global variable (for example, **g_color1**), then simply place them in brackets.  (i.e. **[g_color2]**).  For a complete list of global variables see below.
+
 **type**:  There are several types.  Use one which is best applicable to your property.  
 * textarea  [for HTML]
 * input [for any type of input]
